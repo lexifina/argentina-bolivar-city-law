@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/bolivar/acts",
+ "path": "argentina/buenos-aires/bolivar/acts",
+ "acts": 60,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Bolívar (SIBOM)",
+ "name": "Bolívar",
+ "code": "AR-B-BOLIVAR",
+ "language": "es",
+ "coverage": "60 acts, 60 dated versions from 2016-10-18 to 2018-02-10; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2016-10-18",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: Boletín Oficial Municipal de Bolívar (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
